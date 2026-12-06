@@ -1,5 +1,5 @@
 {
-  "commit": "9e15a42f4215557f36631c84fd3e3490bbbcf92b",
+  "commit": "d71c545ead70e316b22da01478bd97faefd1a93e",
   "config": {
     "elite": 4,
     "gene_rate": 0.25,
@@ -13,64 +13,64 @@
   },
   "fitness_function": "mean over matches of (win 1, draw 0.25, loss 0); opponents: Charger, Kiter and Sniper at defaults and 3/3/3, plus the last 8 champions; fixed training seeds, both spawn sides; ties: more damage dealt, then lower population index",
   "format": 1,
-  "generation": 4999,
+  "generation": 5099,
   "genome": {
     "behavior": "sniper",
-    "loadout": "5-2-2",
+    "loadout": "5-3-1",
     "params": {
-      "aim_tol": 0.05,
+      "aim_tol": 0.057,
       "arrive_radius": 3.0,
-      "blind_ticks": 398,
+      "blind_ticks": 400,
       "dodge_chance": 0.61,
       "dodge_horizon": 60.0,
-      "dodge_margin": 16.481,
-      "evade_dist": 213.267,
-      "evade_jitter": 5,
-      "evade_ticks": 28,
-      "grid_step": 31.856,
-      "obstacle_clearance": 25.712,
-      "peek_offset": 38.721,
-      "replan_every": 32,
-      "replan_gain": 201.183,
-      "route_margin": 23.081,
-      "stall.min_speed": 0.48,
+      "dodge_margin": 17.147,
+      "evade_dist": 104.074,
+      "evade_jitter": 8,
+      "evade_ticks": 10,
+      "grid_step": 48.083,
+      "obstacle_clearance": 20.627,
+      "peek_offset": 1.506,
+      "replan_every": 29,
+      "replan_gain": 204.335,
+      "route_margin": 36.591,
+      "stall.min_speed": 0.493,
       "stall.reverse_ticks": 60,
-      "stall.stuck_ticks": 11,
-      "steer_tol": 0.6,
+      "stall.stuck_ticks": 15,
+      "steer_tol": 0.59,
       "wall_margin": 30.0
     }
   },
   "held_out": {
-    "digest": "253ddecd52c3857c",
+    "digest": "48d1dd4ccde0c49b",
     "matches": 6000,
     "seed_base": "9000000000",
     "seeds": 1000,
     "status": "experimental",
     "vs_wdl": {
       "charger": [
-        1975,
-        1,
-        24
+        1999,
+        0,
+        1
       ],
       "kiter": [
-        1968,
-        32,
+        1997,
+        3,
         0
       ],
       "sniper": [
-        1907,
-        80,
-        13
+        1865,
+        106,
+        29
       ]
     },
-    "win_rate": 0.975,
-    "wins": 5850
+    "win_rate": 0.9768,
+    "wins": 5861
   },
-  "label": "sniper-5-2-2",
+  "label": "sniper-5-3-1",
   "promotion": "win rate vs Gen 0 >= 65% to promote; above 70% the champion is held from promotion and labeled experimental, and the CoS tells Nye",
   "training": {
-    "damage": 0.8514,
-    "fitness": 0.6349,
+    "damage": 0.8665,
+    "fitness": 0.6591,
     "matches": 176,
     "seed_base": "1000000",
     "vs_scripted": 0.9792
